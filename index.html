@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UrbanYield | Reducing Urban Food Waste</title>
+
+  <style>
+    :root {
+      --green: #1f9d55;
+      --blue: #1e3a8a;
+      --light: #f8fafc;
+      --dark: #0f172a;
+      --gray: #64748b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      position: fixed;
+      width: 100%;
+      background: white;
+      padding: 15px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: var(--green);
+      font-size: 20px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: var(--gray);
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--blue);
+    }
+
+    section {
+      padding: 100px 8%;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 100vh;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+      color: var(--blue);
+    }
+
+    .hero p {
+      margin-bottom: 25px;
+      color: var(--gray);
+    }
+
+    .cta {
+      padding: 12px 24px;
+      background: var(--green);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .cta:hover {
+      background: #15803d;
+    }
+
+    .hero img {
+      max-width: 450px;
+      width: 100%;
+    }
+
+    .section-title {
+      font-size: 30px;
+      margin-bottom: 20px;
+      color: var(--blue);
+    }
+
+    .content {
+      max-width: 800px;
+    }
+
+    .business-box {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+
+    .linkedin {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      max-width: 600px;
+    }
+
+    .linkedin-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .linkedin-header div {
+      margin-left: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: var(--dark);
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero img {
+        margin-top: 30px;
+      }
+
+      header {
+        padding: 15px 5%;
+      }
+
+      section {
+        padding: 80px 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>UrbanYield</h1>
+  <nav>
+    <a href="#problem">Problem</a>
+    <a href="#business">Business</a>
+    <a href="#launch">Launch</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Turn Food Waste into Revenue</h2>
+    <p>
+      UrbanYield is a B2B marketplace connecting restaurants and grocery stores with food banks and secondary buyers — transforming surplus into value.
+    </p>
+    <button class="cta" onclick="scrollToSection('launch')">
+      Request Early Access
+    </button>
+  </div>
+  <img src="placeholder.jpg" alt="UrbanYield Platform">
+</section>
+
+<section id="problem">
+  <h2 class="section-title">The Problem & Our Solution</h2>
+  <div class="content">
+    <p>
+      Nearly 40% of food in urban supply chains never reaches a plate. For restaurants and grocery stores, this isn't just waste — it's lost revenue, inefficient operations, and rising disposal costs.
+    </p>
+    <br>
+    <p>
+      UrbanYield solves this by creating a real-time B2B marketplace where surplus food is intelligently matched with:
+    </p>
+    <br>
+    <ul>
+      <li>✔ Secondary buyers (discount resellers)</li>
+      <li>✔ Food banks & NGOs</li>
+      <li>✔ Industrial processors (composting, feed)</li>
+    </ul>
+    <br>
+    <p>
+      Instead of throwing value away, businesses monetize it — while contributing to a more sustainable ecosystem.
+    </p>
+  </div>
+</section>
+
+<section id="business">
+  <h2 class="section-title">Business Model</h2>
+  <div class="business-box">
+    <p><strong>SaaS Subscription:</strong></p>
+    <ul>
+      <li>Starter (small restaurants)</li>
+      <li>Growth (multi-location businesses)</li>
+      <li>Enterprise (large chains)</li>
+    </ul>
+    <br>
+    <p><strong>Transaction Fees:</strong></p>
+    <p>
+      A percentage fee on every successful surplus transaction routed through the platform.
+    </p>
+    <br>
+    <p><strong>Logistics-as-a-Service (Future):</strong></p>
+    <p>
+      Integrated pickup and routing for seamless supply chain execution.
+    </p>
+  </div>
+</section>
+
+<section id="launch">
+  <h2 class="section-title">Launch Announcement</h2>
+
+  <div class="linkedin">
+    <div class="linkedin-header">
+      <img src="https://via.placeholder.com/40" alt="profile" style="border-radius:50%;">
+      <div>
+        <strong>UrbanYield</strong><br>
+        <small>Launching Soon</small>
+      </div>
+    </div>
+
+    <p>
+      🏙️ Your city is throwing away a fortune.
+      <br><br>
+      Nearly 40% of urban food supply never reaches a plate. For businesses, that's not waste — it's lost revenue.
+      <br><br>
+      We’re building UrbanYield to change that.
+      <br><br>
+      A platform that helps restaurants and grocers turn surplus into value — connecting them with buyers, food banks, and sustainable processing.
+      <br><br>
+      ♻️ Less waste. More efficiency. Real impact.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 UrbanYield. All rights reserved.</p>
+  <p>Contact: hello@urbanyield.com</p>
+</footer>
+
+<script>
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({
+      behavior: 'smooth'
+    });
+  }
+</script>
+
+</body>
+</html>
