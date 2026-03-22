@@ -3,52 +3,55 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>UrbanYield | Reducing Urban Food Waste</title>
+  <title>UrbanYield | Turn Waste into Value</title>
 
   <style>
     :root {
-      --green: #1f9d55;
-      --blue: #1e3a8a;
-      --light: #f8fafc;
+      --green: #22c55e;
+      --blue: #2563eb;
       --dark: #0f172a;
-      --gray: #64748b;
+      --light: #f8fafc;
+      --glass: rgba(255, 255, 255, 0.6);
     }
 
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: "Inter", -apple-system, sans-serif;
     }
 
     body {
-      background: var(--light);
+      background: linear-gradient(135deg, #f0fdf4, #eff6ff);
       color: var(--dark);
-      line-height: 1.6;
+      scroll-behavior: smooth;
     }
 
     header {
       position: fixed;
       width: 100%;
-      background: white;
-      padding: 15px 8%;
+      padding: 18px 8%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.7);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
       z-index: 1000;
     }
 
     header h1 {
       color: var(--green);
       font-size: 20px;
+      font-weight: 700;
     }
 
     nav a {
-      margin-left: 20px;
+      margin-left: 25px;
       text-decoration: none;
-      color: var(--gray);
+      color: #475569;
       font-weight: 500;
+      transition: 0.3s;
     }
 
     nav a:hover {
@@ -56,74 +59,92 @@
     }
 
     section {
-      padding: 100px 8%;
+      padding: 110px 8%;
     }
 
     .hero {
+      min-height: 100vh;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      min-height: 100vh;
+      flex-wrap: wrap;
     }
 
     .hero-text {
-      max-width: 500px;
+      max-width: 520px;
     }
 
     .hero h2 {
-      font-size: 42px;
+      font-size: 48px;
+      line-height: 1.2;
       margin-bottom: 20px;
-      color: var(--blue);
+      background: linear-gradient(90deg, var(--green), var(--blue));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
 
     .hero p {
-      margin-bottom: 25px;
-      color: var(--gray);
+      color: #475569;
+      margin-bottom: 30px;
+      font-size: 16px;
     }
 
     .cta {
-      padding: 12px 24px;
-      background: var(--green);
-      color: white;
+      padding: 14px 28px;
       border: none;
-      border-radius: 8px;
-      cursor: pointer;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--green), var(--blue));
+      color: white;
       font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
     }
 
     .cta:hover {
-      background: #15803d;
+      transform: translateY(-2px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
     }
 
     .hero img {
-      max-width: 450px;
-      width: 100%;
+      width: 480px;
+      max-width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.2);
     }
 
     .section-title {
-      font-size: 30px;
-      margin-bottom: 20px;
-      color: var(--blue);
+      font-size: 34px;
+      margin-bottom: 25px;
+      background: linear-gradient(90deg, var(--blue), var(--green));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .glass-card {
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.08);
     }
 
     .content {
       max-width: 800px;
     }
 
-    .business-box {
-      background: white;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
     }
 
     .linkedin {
       background: white;
+      border-radius: 16px;
       padding: 25px;
-      border-radius: 12px;
       border: 1px solid #e2e8f0;
       max-width: 600px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
     }
 
     .linkedin-header {
@@ -132,14 +153,15 @@
       margin-bottom: 15px;
     }
 
-    .linkedin-header div {
-      margin-left: 10px;
+    .linkedin-header img {
+      border-radius: 50%;
+      margin-right: 10px;
     }
 
     footer {
+      padding: 40px;
       text-align: center;
-      padding: 30px;
-      background: var(--dark);
+      background: linear-gradient(90deg, var(--dark), #020617);
       color: white;
     }
 
@@ -151,14 +173,6 @@
 
       .hero img {
         margin-top: 30px;
-      }
-
-      header {
-        padding: 15px 5%;
-      }
-
-      section {
-        padding: 80px 5%;
       }
     }
   </style>
@@ -179,57 +193,53 @@
   <div class="hero-text">
     <h2>Turn Food Waste into Revenue</h2>
     <p>
-      UrbanYield is a B2B marketplace connecting restaurants and grocery stores with food banks and secondary buyers — transforming surplus into value.
+      A B2B marketplace transforming surplus inventory into value by connecting restaurants and grocers with buyers, food banks, and processors.
     </p>
     <button class="cta" onclick="scrollToSection('launch')">
       Request Early Access
     </button>
   </div>
-  <img src="placeholder.jpg" alt="UrbanYield Platform">
+
+  <img 
+    src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f"
+    alt="Urban food supply"
+    loading="lazy"
+  >
 </section>
 
 <section id="problem">
-  <h2 class="section-title">The Problem & Our Solution</h2>
-  <div class="content">
+  <h2 class="section-title">The Problem & Solution</h2>
+  <div class="glass-card content">
     <p>
-      Nearly 40% of food in urban supply chains never reaches a plate. For restaurants and grocery stores, this isn't just waste — it's lost revenue, inefficient operations, and rising disposal costs.
+      Nearly 40% of urban food supply is wasted — translating into billions in lost revenue and operational inefficiencies.
     </p>
     <br>
     <p>
-      UrbanYield solves this by creating a real-time B2B marketplace where surplus food is intelligently matched with:
+      UrbanYield transforms this inefficiency into opportunity through a real-time marketplace:
     </p>
-    <br>
     <ul>
-      <li>✔ Secondary buyers (discount resellers)</li>
-      <li>✔ Food banks & NGOs</li>
-      <li>✔ Industrial processors (composting, feed)</li>
+      <li>Secondary buyers purchase surplus at discounted rates</li>
+      <li>Food banks receive near-expiry inventory</li>
+      <li>Industrial partners process remaining waste sustainably</li>
     </ul>
     <br>
     <p>
-      Instead of throwing value away, businesses monetize it — while contributing to a more sustainable ecosystem.
+      Result: Higher margins, lower waste, and measurable impact.
     </p>
   </div>
 </section>
 
 <section id="business">
   <h2 class="section-title">Business Model</h2>
-  <div class="business-box">
-    <p><strong>SaaS Subscription:</strong></p>
-    <ul>
-      <li>Starter (small restaurants)</li>
-      <li>Growth (multi-location businesses)</li>
-      <li>Enterprise (large chains)</li>
-    </ul>
+  <div class="glass-card content">
+    <p><strong>SaaS Subscriptions</strong></p>
+    <p>Tiered pricing for restaurants, chains, and enterprise clients.</p>
     <br>
-    <p><strong>Transaction Fees:</strong></p>
-    <p>
-      A percentage fee on every successful surplus transaction routed through the platform.
-    </p>
+    <p><strong>Transaction Fees</strong></p>
+    <p>A percentage cut from each successful match.</p>
     <br>
-    <p><strong>Logistics-as-a-Service (Future):</strong></p>
-    <p>
-      Integrated pickup and routing for seamless supply chain execution.
-    </p>
+    <p><strong>Logistics Layer (Future)</strong></p>
+    <p>End-to-end pickup, routing, and fulfillment.</p>
   </div>
 </section>
 
@@ -238,7 +248,7 @@
 
   <div class="linkedin">
     <div class="linkedin-header">
-      <img src="https://via.placeholder.com/40" alt="profile" style="border-radius:50%;">
+      <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50" width="40">
       <div>
         <strong>UrbanYield</strong><br>
         <small>Launching Soon</small>
@@ -246,28 +256,24 @@
     </div>
 
     <p>
-      🏙️ Your city is throwing away a fortune.
-      <br><br>
-      Nearly 40% of urban food supply never reaches a plate. For businesses, that's not waste — it's lost revenue.
-      <br><br>
-      We’re building UrbanYield to change that.
-      <br><br>
-      A platform that helps restaurants and grocers turn surplus into value — connecting them with buyers, food banks, and sustainable processing.
-      <br><br>
+      🏙️ Your city is throwing away a fortune.<br><br>
+      Nearly 40% of food never reaches a plate — not waste, but lost value.<br><br>
+      We're building UrbanYield to fix that.<br><br>
+      A platform that connects surplus supply with real demand.<br><br>
       ♻️ Less waste. More efficiency. Real impact.
     </p>
   </div>
 </section>
 
 <footer>
-  <p>© 2026 UrbanYield. All rights reserved.</p>
-  <p>Contact: hello@urbanyield.com</p>
+  <p>© 2026 UrbanYield</p>
+  <p>hello@urbanyield.com</p>
 </footer>
 
 <script>
   function scrollToSection(id) {
     document.getElementById(id).scrollIntoView({
-      behavior: 'smooth'
+      behavior: "smooth"
     });
   }
 </script>
